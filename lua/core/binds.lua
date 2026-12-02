@@ -56,3 +56,5 @@ keymap('n', 'gp',
 keymap('n', 'gn',
     function() vim.diagnostic.jump { count = 1, float = true } end,
     { desc = '[G]o to [N]ext diagnostic' })
+
+keymap('n', '<leader>m', '<cmd>vertical terminal leaf --watch %<CR>')
