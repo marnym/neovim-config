@@ -51,10 +51,10 @@ keymap('n', '<space>x', '<cmd>source %<CR>')
 keymap('v', '<space>x', ':lua<CR>')
 
 keymap('n', 'gp',
-    function() vim.diagnostic.jump { count = -1, float = true } end,
+    function() vim.diagnostic.jump { count = -1 } end,
     { desc = '[G]o to [P]revious diagnostic' })
 keymap('n', 'gn',
-    function() vim.diagnostic.jump { count = 1, float = true } end,
+    function() vim.diagnostic.jump { count = 1 } end,
     { desc = '[G]o to [N]ext diagnostic' })
 
 keymap('n', '<leader>m', '<cmd>vertical terminal leaf --watch %<CR>')
